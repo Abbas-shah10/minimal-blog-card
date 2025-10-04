@@ -1,0 +1,71 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.card {
+  width: 350px;
+  margin-top: 3rem;
+  background-color: aliceblue;
+  border-radius: 20px;
+  box-shadow: 4px 0px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  padding: 9px 5px;
+  border-radius: 20px;
+  margin-bottom: 17px;
+}
+
+.card span {
+  border: 1px solid #dfdfdf;
+  font-weight: 600;
+  color: purple;
+  border-radius: 20px;
+  background-color: #dfdfdf;
+  padding: 2px 9px;
+}
+
+.card .details {
+  margin: 0 18px;
+}
+
+.card h2 {
+  margin: 10px 0;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: normal;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: 10px 0;
+  color: #adadad;
+}
+
+.card h5 {
+  margin: 12px 0;
+  color: rgb(70, 69, 69);
+  font-size: 18px;
+}
+
+hr {
+  width: 100%;
+}
+
+@media (min-width: 412px) {
+  p {
+    font-size: 0.5rem;
+  }
+  img {
+    width: 100%;
+  }
+}
